@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Webpage</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <a class="navbar-brand" href="#">Bootstrap</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <div class="container mt-5">
+      <h3 class="mt-5 mb-3">Registration Form</h3>
+      <form action="">
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label for="firstName" class="form-label">First name: </label>
+            <input type="text" class="form-control" id="firstName" />
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="lastName" class="form-label">Last name: </label>
+            <input type="text" class="form-control" id="lastName" />
+          </div>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email: </label>
+          <input type="email" class="form-control" id="email" required />
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Password: </label>
+          <input type="password" class="form-control" id="password" required />
+        </div>
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="termsCheck" />
+          <label class="form-check-label" for="termsCheck"
+            >I agree to the terms and conditions.</label
+          >
+        </div>
+        <button type="submit" class="btn btn-success">Submit</button>
+      </form>
+      <h3 class="mt-5 mb-3">Registered Users</h3>
+      <div class="table-responsive">
+        <table class="table table-striped table-hover">
+          <thead>
+            <tr>
+              <th>First Name</th>
+              <th>Last Name</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>John</td>
+              <td>Doe</td>
+              <td>john@example.com</td>
+            </tr>
+            <tr>
+              <td>Jane</td>
+              <td>Doe</td>
+              <td>jane@example.com</td>
+            </tr>
+            <tr>
+              <td>Alex</td>
+              <td>Doe</td>
+              <td>alex@example.com</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="container-fluid">
+        <img
+          class="img-fluid"
+          src="https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg"
+          alt=""
+        />
+        <img
+          class="img-fluid rounded-circle mt-5"
+          src="https://images.pexels.com/photos/16389528/pexels-photo-16389528.jpeg"
+          alt=""
+        />
+        <div class="btn-container">
+          <button class="btn btn-warning mt-5">Button 1</button>
+          <button class="btn btn-danger mt-3 d-none d-md-block">
+            Button 2
+          </button>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
